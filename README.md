@@ -88,8 +88,16 @@ It represents my early exploration of building interactive applications using Py
 </p>
 
 <p align="center">
-<img src="./assets/music_player.mp4" alt="Music Player Application Demonstration" width="85%">
+<img src="./assets/music_player.gif" alt="Music Player Application Demonstration" width="85%">
 </p>
+
+<p align="center">
+<strong>🔊 Audio Demonstration</strong>
+</p>
+
+<blockquote>
+<strong>Note:</strong> To experience the actual sound and music playback functionality of the application, please download or play the <code>music_player.mp4</code> recording available in the <code>assets/</code> directory. The recording captures the application's music playback experience with sound.
+</blockquote>
 
 <h2>📂 Project Structure</h2>
 
