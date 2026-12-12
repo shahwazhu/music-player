@@ -200,7 +200,7 @@ This project represents a part of my early software development journey and my e
 </p>
 
 <p>
-The original source code is preserved to maintain the authenticity of my implementation and demonstrate my programming approach during that stage of my development journey.
+The original source code is preserved to maintain the authenticity of my implementation and demonstrate my programming approach during that stage of my development journey. The source code is not polished, changed or beautified using any AI tools.
 </p>
 
 <h2>👨‍💻 Author</h2>
