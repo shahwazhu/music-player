@@ -88,7 +88,7 @@ It represents my early exploration of building interactive applications using Py
 </p>
 
 <p align="center">
-<img src="./assets/preview.gif" alt="Music Player Application Demonstration" width="85%">
+<img src="./assets/music_player.mp4" alt="Music Player Application Demonstration" width="85%">
 </p>
 
 <h2>📂 Project Structure</h2>
