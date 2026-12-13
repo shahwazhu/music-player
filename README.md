@@ -214,7 +214,7 @@ Cybersecurity Professional | VAPT | Application Security | Early Development Pro
 <p>
 <a href="https://github.com/shahwazhu">GitHub Profile</a>
 &nbsp; | &nbsp;
-<a href="https://linkedin.com/in/">LinkedIn Profile</a>
+<a href="https://www.linkedin.com/in/shhu/">LinkedIn Profile</a>
 </p>
 
 <p align="center">
